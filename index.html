@@ -4,11 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wdth,wght@0,75..100,300;1,75..100,300&display=swap');
+</style>
 </head>
+
+
+
 <body>
     <Section>
         <nav>
-            <img src=""./assets/FES.svg" alt="FES Logo"
+            <img class="logo" src="./assets/FES.svg" alt="FES Logo">
             <ul>
                 <li><a href="#about">About</a></li>
                 <li><a href="#discord">Discord</a></li>
@@ -16,36 +23,49 @@
             </ul>
         </nav> 
         <header>
-            <div>
+            <div class="row">
+            <div class="home__description">
                 <h1>Best Place to Learn Frontend</h1>
-                <p>Go from being an absolute beginner to a confident developer</p>
-                <button>Begin Now!</button>
+                <p class="subheader"> Go from being an absolute beginner to a confident developer</p>
+                <button class="home__description--button">Begin Now!</button>
             </div>
             <figure>
-                <img src="./assets/laptop.png" alt="Laptop Image">
+                <img src="./assets/laptop.png" alt="open laptop displaying frontend development screen in a bright learning hero section">
             </figure>
         </header>
+    </div>
     </Section>
 
     <main>
         <section id="about">
             <h2>About Us</h2>
-            <div>
-                <p>A bootcamp for absolute beginners to learn frontend development. We provide a comprehensive curriculum, hands-on projects, and a supportive community to help you succeed in your frontend development journey.</p>
-                <p>Become a confident frontend developer with our structured learning path, expert guidance, and real-world projects. Join us today and start your journey towards becoming a skilled frontend developer!</p>
+            <div class="row">
+            <div class="section__description">
+                <div class="section__description--wrapper">
+                <p class="section__description--para">
+                    A bootcamp for absolute beginners to learn frontend development. We provide a comprehensive curriculum, hands-on projects, and a supportive community to help you succeed in your frontend development journey.</p>
+                <p class="section__description--para">
+                    Become a confident frontend developer with our structured learning path, expert guidance, and real-world projects. Join us today and start your journey towards becoming a skilled frontend developer!</p>
+                </div>
                 </div>  
-           <figure>
-                <img src="./assets/about.jpg" alt="">
+           <figure class="about__img--wrapper">
+                <img src="./assets/about.jpg" alt="learner using a laptop with learning materials nearby to study frontend development"> 
             </figure>
         </section>
+
+
         <section id="discord">
             <h2>Discord</h2>
-            <figure>
-                <img src="./assets/discord.png" alt="Discord Logo">
+            <div class="row">
+            <div class="section__description">
+            <figure class="about__img--wrapper">
+                <img src="./assets/discord.png" alt="Discord logo representing the community chat space for learners">
             </figure>
-            <div>
-                <p>Our Discord community is a vibrant and supportive space where learners can connect, share knowledge, and collaborate on projects. Whether you're looking for help with a coding problem, want to share your progress, or just want to chat with fellow frontend enthusiasts, our Discord server is the place to be!</p>
-            <p>Join our Discord community to connect with other learners and get support!</p>
+            <div class="section__description--wrapper">
+                <p class="section__description--para">Our Discord community is a vibrant and supportive space where learners can connect, share knowledge, and collaborate on projects. Whether you're looking for help with a coding problem, want to share your progress, or just want to chat with fellow frontend enthusiasts, our Discord server is the place to be!</p>
+            <p class="section__description--para">Join our Discord community to connect with other learners and get support!</p>
+            </div>
+        </div>
             </div>
                   
         </section>
@@ -53,20 +73,20 @@
             <h2>Contact Us</h2>
             <form action=""
             <span>Email Address</span>
-            <input type="text" placeholder="jane@example.com">
+            <input type="email" placeholder="jane@example.com">
             <span>Message</span>
-            <textarea placeholder="Your message here..."></textarea>
+            <textarea type="text" placeholder="Your message here..."></textarea>
             <button type="submit">Send Message</button>
 
             <p>Have questions? Get in touch with us!</p>
         </section>
     </main>
     <footer>
-        <img src="./assets/FES.svg" alt="FES Logo">
-        <div>
-        <a href="#about">About</a>
-        <a href="#discord">Discord</a>
-        <a href="#contact">Contact</a>
+        <img class="footer__logo" src="./assets/FES.svg" alt="Frontend Simplified brand logo for the site footer">
+        <div class="footer__links">
+        <a class="footer__link" href="#about">About</a>
+        <a class="footer__link" href="#discord">Discord</a>
+        <a class="footer__link" href="#contact">Contact</a>
         </div>
         <p> Copyright Frontend Simplified  </p>
     </footer>
